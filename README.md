@@ -11,4 +11,10 @@ THIS IS NOT INTENDED TO BE A ONE-SIZE-FITS-ALL SIM. It was built for a finless r
 
 <img width="389" height="359" alt="image" src="https://github.com/user-attachments/assets/de7ee7dd-dbe2-400a-9f92-bd71b6e6ea5b" />
 
-Of course, integrate only from 0 to 0.254. X axis is meters, y axis is kilos.
+Of course, integrate only from 0.07 to 0.254. X axis is meters, y axis is kilos. From 0 to 0.07, use the Aero-RCJ file plus the function given in the image to get the mass as a function of time and then integrate as such.
+
+
+Currently working on adding aerodynamics and putting finishing touches on wind gusts/natural disturbances.
+
+Sensor for gimbal saturation and roll resonance failure built, sensor lag and servo limit still have to be built.
+Next update will have aerodynamics and servo specs built in to the sim.
